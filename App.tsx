@@ -1,15 +1,13 @@
-import { View, Text } from 'react-native';
+import { View, Text, Button, Alert } from 'react-native';
 
 export default function App() {
   return (
     <View>
-      <View>
-        <Text>MI PERFIL</Text>
-        <Text>Nombre: Paulette Campoverde</Text>
-        <Text>Curso: Segundo E2 BGU</Text>
-        <Text>Especialidad: Desarrollo de Software</Text>
-        <Text>Edad: 16</Text>
-      </View>
+      <Text>Presiona el botón para recibir un super mega saludo</Text>
+      <Button
+        title="SALUDAR"
+        onPress={() => Alert.alert('¡Holiwiii!', 'Bienvenido a mi aplicación de juegos online ')}
+      />
     </View>
   );
 }
